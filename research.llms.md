@@ -261,7 +261,7 @@ This paper constructs regional welfare ratios for Ghana from 1955 to 2005, combi
 
 Using consumption baskets matched to the diets of Ghana’s three ecological zones, I show that national baskets understate living standards in the northern savannah, and that the widening gap between regions in 1988–2005 came mainly from rural areas.
 
-### Slave emancipation and agricultural output in the Cape Colony
+### Emancipation and output in the Cape Colony
 
 I. Martins
 
