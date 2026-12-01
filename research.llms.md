@@ -287,6 +287,8 @@ Many accounts of early modern elites hold that the privileges states sold made t
 
 The Dutch East India Company auctioned the right to sell alcohol at the Cape every year. The settlers who won these rights already owned enslaved people more often than others, and those who ran them as a business accumulated more, while their families lasted no longer than other settler families.
 
+[Replication package ↗](https://doi.org/10.3886/icpsr319899.v1)
+
 ## Work in progress
 
 manuscripts
