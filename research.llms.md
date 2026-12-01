@@ -273,7 +273,7 @@ Slaveholders in the Cape Colony put enslaved people to work and used them as col
 
 After emancipation, wine output in Stellenbosch and Drakenstein fell more among farmers whose London compensation fell further below the Cape valuation of the people they had enslaved, above all among large mixed producers, consistent with the lapse of the security that backed slaveholders’ loans.
 
-[Replication package ↗](https://www.icpsr.umich.edu/sites/icpsr/view/studies/248667)
+[Replication package ↗](https://doi.org/10.3886/E248667V2)
 
 ### Held by the elite: Monopoly rights and family fortunes at the Cape of Good Hope, 1680–1794
 
