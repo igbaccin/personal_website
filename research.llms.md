@@ -333,6 +333,12 @@ I. Martins and E. Green
 
 I. Martins, P. Aboagye, and G. Austin
 
+Abstract
+
+Ghana’s governments developed northerners faster than they developed the north. We ask when the north–south divide started, and whether it was a legacy of colonial rule or developed later. We follow access to schooling and wage work, and outcomes in adult height, child survival and household spending, from people born in the 1890s to children born in 2021, by region of birth where the sources allow. People born in the north under colonial rule received virtually no schooling and had little work besides farming, and children from northern homes were twice as likely to die before the age of five as those from southern homes in the 1960s. These differences in access were inherited from colonial rule. The difference in child survival has since been overcome and the gap in schooling has narrowed, while northern adults were as tall as southern ones throughout. Purchasing power, measured at local food prices, was similar in the north and south in the late 1980s; then the north–south gap appeared quickly in the 1990s. Up to 2012/13, northern-born people who had migrated to the south spent like southerners of the same schooling. So the renewed divide is one between places, a gap of the north as a place. The north remains a reserve of labour for the south, and although northerners now leave it schooled at public expense and live in much the same way as southerners, for a northerner the way out of poverty still runs south.
+
+The north–south gaps in schooling and child survival that Ghana inherited from colonial rule have narrowed or closed, and the gap in household spending that opened in the 1990s is a gap between places, since northerners living in the south spent like southerners of the same schooling.
+
 ## Essays & media
 
 contributions
