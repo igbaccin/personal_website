@@ -286,7 +286,7 @@ description: "Publications by Igor B. Martins on African economic history, slave
     </details>
     <p class="finding" data-i18n="find.emancipation">After emancipation, wine output in Stellenbosch and Drakenstein fell more among farmers whose London compensation fell further below the Cape valuation of the people they had enslaved, above all among large mixed producers, consistent with the lapse of the security that backed slaveholders’ loans.</p>
 
-    <a class="paper-link" href="https://www.icpsr.umich.edu/sites/icpsr/view/studies/248667"><span data-i18n="st.replication">Replication package</span> ↗</a>
+    <a class="paper-link" href="https://doi.org/10.3886/E248667V2"><span data-i18n="st.replication">Replication package</span> ↗</a>
 
   </div>
 </article>
