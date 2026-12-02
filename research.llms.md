@@ -321,6 +321,10 @@ Growth depends on both gains in expansion and losses in contraction. We present 
 
 Across 105 countries since 1955, productivity and inputs often moved in opposite directions, and a country’s earlier record of growing and shrinking helps predict its later expansion.
 
+### Institutions, inefficiency, and resilience to shrinking: A cross-sectional study of developing countries, 1970–2020
+
+A. Smythe and I. Martins
+
 ### Forebearers: The forgotten women of the Cape Colony
 
 J. Cilliers and I. Martins
