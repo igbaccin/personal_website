@@ -361,6 +361,14 @@ description: "Publications by Igor B. Martins on African economic history, slave
 <article class="publication">
 
   <div>
+    <h3>Institutions, inefficiency, and resilience to shrinking: A cross-sectional study of developing countries, 1970–2020</h3>
+    <p>A. Smythe <span data-i18n="w.and">and</span> I. Martins</p>
+
+  </div>
+</article>
+<article class="publication">
+
+  <div>
     <h3>Forebearers: The forgotten women of the Cape Colony</h3>
     <p>J. Cilliers <span data-i18n="w.and">and</span> I. Martins</p>
 
