@@ -293,6 +293,24 @@ The Dutch East India Company auctioned the right to sell alcohol at the Cape eve
 
 manuscripts
 
+### Income inequality in late colonial Angola, 1940–1970: A calibration exercise
+
+I. Martins
+
+### What are institutions made of? A social contract approach
+
+I. Martins and E. Green
+
+### Northerners and the North: The Ghanaian gap, 1890–2022
+
+I. Martins, P. Aboagye, and G. Austin
+
+Abstract
+
+Ghana’s governments developed northerners faster than they developed the north. We ask when the north–south divide started, and whether it was a legacy of colonial rule or developed later. We follow access to schooling and wage work, and outcomes in adult height, child survival and household spending, from people born in the 1890s to children born in 2021, by region of birth where the sources allow. People born in the north under colonial rule received virtually no schooling and had little work besides farming, and children from northern homes were twice as likely to die before the age of five as those from southern homes in the 1960s. These differences in access were inherited from colonial rule. The difference in child survival has since been overcome and the gap in schooling has narrowed, while northern adults were as tall as southern ones throughout. Purchasing power, measured at local food prices, was similar in the north and south in the late 1980s; then the north–south gap appeared quickly in the 1990s. Up to 2012/13, northern-born people who had migrated to the south spent like southerners of the same schooling. So the renewed divide is one between places, a gap of the north as a place. The north remains a reserve of labour for the south, and although northerners now leave it schooled at public expense and live in much the same way as southerners, for a northerner the way out of poverty still runs south.
+
+The north–south gaps in schooling and child survival that Ghana inherited from colonial rule have narrowed or closed, and the gap in household spending that opened in the 1990s is a gap between places, since northerners living in the south spent like southerners of the same schooling.
+
 ### Democracy and rural inequality in Kenya, 1997–2010
 
 J. Makuei and I. Martins
@@ -303,11 +321,11 @@ Democratic transitions can expand access to rural infrastructure and productive 
 
 Across 31 Kenyan constituencies from 1997 to 2010, rural households gained better access to fertiliser, roads and markets after the first democratic transfer of power, while the gap in household wealth between constituencies barely changed.
 
-### Income inequality in late colonial Angola, 1940–1970: A calibration exercise
-
-I. Martins
-
 ### Wealth and adult mortality in a pre-industrial settler society: Evidence from Cape probate inventories
+
+J. Cilliers and I. Martins
+
+### Forebearers: The forgotten women of the Cape Colony
 
 J. Cilliers and I. Martins
 
@@ -324,24 +342,6 @@ Across 105 countries since 1955, productivity and inputs often moved in opposite
 ### Institutions, inefficiency, and resilience to shrinking: A cross-sectional study of developing countries, 1970–2020
 
 A. Smythe and I. Martins
-
-### Forebearers: The forgotten women of the Cape Colony
-
-J. Cilliers and I. Martins
-
-### What are institutions made of? A social contract approach
-
-I. Martins and E. Green
-
-### Northerners and the North: The Ghanaian gap, 1890–2022
-
-I. Martins, P. Aboagye, and G. Austin
-
-Abstract
-
-Ghana’s governments developed northerners faster than they developed the north. We ask when the north–south divide started, and whether it was a legacy of colonial rule or developed later. We follow access to schooling and wage work, and outcomes in adult height, child survival and household spending, from people born in the 1890s to children born in 2021, by region of birth where the sources allow. People born in the north under colonial rule received virtually no schooling and had little work besides farming, and children from northern homes were twice as likely to die before the age of five as those from southern homes in the 1960s. These differences in access were inherited from colonial rule. The difference in child survival has since been overcome and the gap in schooling has narrowed, while northern adults were as tall as southern ones throughout. Purchasing power, measured at local food prices, was similar in the north and south in the late 1980s; then the north–south gap appeared quickly in the 1990s. Up to 2012/13, northern-born people who had migrated to the south spent like southerners of the same schooling. So the renewed divide is one between places, a gap of the north as a place. The north remains a reserve of labour for the south, and although northerners now leave it schooled at public expense and live in much the same way as southerners, for a northerner the way out of poverty still runs south.
-
-The north–south gaps in schooling and child survival that Ghana inherited from colonial rule have narrowed or closed, and the gap in household spending that opened in the 1990s is a gap between places, since northerners living in the south spent like southerners of the same schooling.
 
 ## Essays & media
 
