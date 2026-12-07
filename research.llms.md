@@ -17,20 +17,6 @@ reports & thesis
 
 [Google Scholar ↗](https://scholar.google.com/citations?user=VRHCkE0AAAAJ&hl=en)
 
-Accepted
-
-### [The case for artisanal doctoral supervision](https://doi.org/10.1080/03075079.2026.2775036)
-
-I. Martins
-
-*Studies in Higher Education*
-
-Abstract
-
-Universities increasingly organise doctoral supervision through study plans and progress reviews. These instruments protect students by making promised support verifiable. They also establish an early account of the research against which later progress is judged. In humanities research, new evidence may unsettle that account, and a change that improves the thesis can then look like a failure to keep to the plan. This conceptual article brings together research on doctoral supervision and research on how universities assess academic work to develop a typology of supervision. It distinguishes structure, which makes support reliable, from judgement, which helps students decide what a discovery means for their thesis. Their combination produces nominal, unstructured, bureaucratic, and artisanal supervision. Bureaucratic supervision combines reliable support with weak judgement and suits reviews that measure progress against the plan. Artisanal supervision uses reliable structure to make room for justified changes to the thesis within the time a doctorate allows. The article argues that formal records capture intellectual judgement poorly and can steer supervision towards what they record. It proposes revisable plans and brief, protected records of reasons, so that universities can hold supervision to account while leaving room for discovery.
-
-Universities track doctoral students through study plans and progress reviews. I propose revisable plans and brief records of reasons, so that supervisors remain accountable and students can still change course when new evidence calls for it.
-
 Forthcoming
 
 ### Från arbetskraft till kapital: Slaveriets ekonomiska logik i globalt perspektiv
@@ -44,6 +30,20 @@ Abstract
 Slavery is usually analysed as an extreme form of labour coercion. This article treats it instead as a property regime over persons that simultaneously organises labour and creates alienable assets that can be valued, transferred, and pledged. I distinguish feasible collateralisation from systemic collateralisation: the former requires enforceable remedies, the latter requires routinised instruments and repeatable enforcement channels that make slave property legible to third parties. Evidence from classical Athens and Rome shows that enslaved people could serve as collateral without modern registries, separating feasibility from systemic use. Comparative case studies of nineteenth-century Brazil and the Cape Colony trace when slave-backed lending became routine, highlighting the roles of creditor remedies, foreclosure, courts, and market liquidity. The findings reframe the slavery and capitalism debate and interpret emancipation as a shock to collateral and creditor protection, not only to labour relations.
 
 Enslaved people could serve as collateral as early as classical Athens and Rome, and in nineteenth-century Brazil and the Cape Colony courts and foreclosure made slave-backed lending routine, so emancipation also wiped out collateral that creditors relied on.
+
+2026
+
+### [The case for artisanal doctoral supervision](https://doi.org/10.1080/03075079.2026.2775036)
+
+I. Martins
+
+*Studies in Higher Education*
+
+Abstract
+
+Universities increasingly organise doctoral supervision through study plans and progress reviews. These instruments protect students by making promised support verifiable. They also establish an early account of the research against which later progress is judged. In humanities research, new evidence may unsettle that account, and a change that improves the thesis can then look like a failure to keep to the plan. This conceptual article brings together research on doctoral supervision and research on how universities assess academic work to develop a typology of supervision. It distinguishes structure, which makes support reliable, from judgement, which helps students decide what a discovery means for their thesis. Their combination produces nominal, unstructured, bureaucratic, and artisanal supervision. Bureaucratic supervision combines reliable support with weak judgement and suits reviews that measure progress against the plan. Artisanal supervision uses reliable structure to make room for justified changes to the thesis within the time a doctorate allows. The article argues that formal records capture intellectual judgement poorly and can steer supervision towards what they record. It proposes revisable plans and brief, protected records of reasons, so that universities can hold supervision to account while leaving room for discovery.
+
+Universities track doctoral students through study plans and progress reviews. I propose revisable plans and brief records of reasons, so that supervisors remain accountable and students can still change course when new evidence calls for it.
 
 2026
 
