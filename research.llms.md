@@ -289,6 +289,20 @@ The Dutch East India Company auctioned the right to sell alcohol at the Cape eve
 
 [Replication package ↗](https://doi.org/10.3886/icpsr319899.v1)
 
+### Democracy and rural inequality in Kenya, 1997–2010
+
+J. Makuei and I. Martins
+
+*Political Geography* · Submitted
+
+Abstract
+
+In December 2002 Kenyans chose to remove the governing party that had been in power since independence. We ask whether public services and household wealth were then distributed differently across rural territory. We followed 1,243 rural households in 33 constituencies through five survey rounds from 1997 to 2010, in each round assessing the extent to which differences between households lay between constituencies. During the last period of Moi’s tenure the divide between constituencies persisted or increased in access to roads, electricity, extension advice and health centres. Post-transition governments and members of Parliament shared public money between constituencies using criteria set by rule, and by 2010 inequalities between constituencies had decreased, particularly for electricity. Divergences in household wealth did not diminish; the share of the differences in household assets that lay between constituencies in 2010 was no different from 1997, and the ranking of constituencies changed little. While constituencies that supported Moi accumulated assets at a faster rate in the late 1990s, this advantage disappeared after 2002, and the constituencies that voted for Kibaki saw no advantage. In 2000, the constituencies furthest from services were placed across the whole range of wealth, so governments distributing services to remote places did not thereby reach those with lower wealth. Census samples show the same convergence in schooling among farming districts and the arid north remaining far behind. In their first decade of electoral alternation Kenyans re-mapped access to public services, while the geography of wealth in rural areas remained unchanged.
+
+We follow 1,243 rural households in 33 constituencies from 1997 to 2010 and show that after Kenya’s 2002 change of government the gaps between constituencies in access to services narrowed, while the geography of wealth stayed in place.
+
+[Replication package ↗](https://doi.org/10.3886/icpsr328282.v1)
+
 ## Work in progress
 
 manuscripts
@@ -310,16 +324,6 @@ Abstract
 Ghana’s governments developed northerners faster than they developed the north. We ask when the north–south divide started, and whether it was a legacy of colonial rule or developed later. We follow access to schooling and wage work, and outcomes in adult height, child survival and household spending, from people born in the 1890s to children born in 2021, by region of birth where the sources allow. People born in the north under colonial rule received virtually no schooling and had little work besides farming, and children from northern homes were twice as likely to die before the age of five as those from southern homes in the 1960s. These differences in access were inherited from colonial rule. The difference in child survival has since been overcome and the gap in schooling has narrowed, while northern adults were as tall as southern ones throughout. Purchasing power, measured at local food prices, was similar in the north and south in the late 1980s; then the north–south gap appeared quickly in the 1990s. Up to 2012/13, northern-born people who had migrated to the south spent like southerners of the same schooling. So the renewed divide is one between places, a gap of the north as a place. The north remains a reserve of labour for the south, and although northerners now leave it schooled at public expense and live in much the same way as southerners, for a northerner the way out of poverty still runs south.
 
 The north–south gaps in schooling and child survival that Ghana inherited from colonial rule have narrowed or closed, and the gap in household spending that opened in the 1990s is a gap between places, since northerners living in the south spent like southerners of the same schooling.
-
-### Democracy and rural inequality in Kenya, 1997–2010
-
-J. Makuei and I. Martins
-
-Abstract
-
-Democratic transitions can expand access to rural infrastructure and productive inputs. It remains unclear whether they can reduce entrenched inequalities in household wealth. We examine this issue in the context of Kenya’s first inter-party transfer of presidential power. We combine electoral outcomes in 31 constituencies with five rounds of rural household surveys from 1997 to 2010. Fertiliser use and road and market access improved over time. In contrast, the spatial distribution of household assets was far more stable: constituencies that were initially advantaged stayed so. Moreover, we find no subsequent economic or public programme benefits for constituencies that elected Mwai Kibaki as president in 2007. Kenya illustrates a key challenge facing Africa’s new democracies. While access can improve over a decade, entrenched inequality can persist.
-
-Across 31 Kenyan constituencies from 1997 to 2010, rural households gained better access to fertiliser, roads and markets after the first democratic transfer of power, while the gap in household wealth between constituencies barely changed.
 
 ### Wealth and adult mortality in a pre-industrial settler society: Evidence from Cape probate inventories
 
