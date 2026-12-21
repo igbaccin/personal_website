@@ -362,6 +362,14 @@ description: "Publications by Igor B. Martins on African economic history, slave
 <article class="publication">
 
   <div>
+    <h3>LLM-based record linkage methods for historical data</h3>
+    <p>A. Rijpma <span data-i18n="w.and">and</span> I. Martins</p>
+
+  </div>
+</article>
+<article class="publication">
+
+  <div>
     <h3>Wealth and adult mortality in a pre-industrial settler society: Evidence from Cape probate inventories</h3>
     <p>J. Cilliers <span data-i18n="w.and">and</span> I. Martins</p>
 
