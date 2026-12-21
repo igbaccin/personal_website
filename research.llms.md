@@ -325,6 +325,10 @@ Ghana’s governments developed northerners faster than they developed the north
 
 The north–south gaps in schooling and child survival that Ghana inherited from colonial rule have narrowed or closed, and the gap in household spending that opened in the 1990s is a gap between places, since northerners living in the south spent like southerners of the same schooling.
 
+### LLM-based record linkage methods for historical data
+
+A. Rijpma and I. Martins
+
 ### Wealth and adult mortality in a pre-industrial settler society: Evidence from Cape probate inventories
 
 J. Cilliers and I. Martins
